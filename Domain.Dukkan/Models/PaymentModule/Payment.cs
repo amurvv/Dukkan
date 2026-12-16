@@ -1,6 +1,7 @@
 ﻿using Domain.Dukkan.Models.OrderModule;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Text;
 
 namespace Domain.Dukkan.Models.PaymentModule
@@ -13,7 +14,7 @@ namespace Domain.Dukkan.Models.PaymentModule
 
         public DateTime PaidAt { get; set; }
 
-        [for("OrderId")]
+        [ForeignKey("OrderId")]
         public Order Order { get; set; }
         public int OrderId { get; set; }
     }

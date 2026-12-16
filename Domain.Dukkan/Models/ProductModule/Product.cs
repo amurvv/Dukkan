@@ -6,7 +6,7 @@ using System.Text;
 
 namespace Domain.Dukkan.Models.ProductModule
 {
-    public class Product
+    public class Product : BaseClass
     {
         public string Name { get; set; }
         public string? Description { get; set; }

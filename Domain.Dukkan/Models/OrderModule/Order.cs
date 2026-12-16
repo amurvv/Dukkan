@@ -19,9 +19,9 @@ namespace Domain.Dukkan.Models.OrderModule
         public Customer customer { get; set; }
         public int CustomerId { get; set; }
 
-        [ForeignKey("PaymentId")]
+    
         public Payment Payment { get; set; }
-        public int PaymentId { get; set; }
+
         public ICollection<OrderItems> OrderItems { get; set; } = new HashSet<OrderItems>();
 
         
